@@ -1,0 +1,5 @@
+Student Name: ANIS
+Class: 2 DVM ISK
+Course: Basic Git and GitHub
+
+Git is used to track changes in project files.
